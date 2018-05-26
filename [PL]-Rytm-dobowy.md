@@ -1,3 +1,12 @@
+## TODO
+translate the page to website and replace it to more general, game mechanism or something like that.
+
+## Hear/View distance
+Character can see at a 3 kms distance.
+All other characters in this distance can be seen, but they can be recognize only from 1 kms.
+
+Obstacles, like forest or hills should obscure the character view.
+
 ## Czas
 Pełen cykl dobowy trwa 24 * 4 = 96 godzin. Czyli dzień będzie trwał dwie nasze doby, po którym nastąpi noc, trwająca podobnie. Wszelkie wystąpiania słowa “dzień” poniżej odnoszą się do dnia świata gry.
 
