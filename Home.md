@@ -2,3 +2,4 @@ Projekt Alcarin to próba stworzenia żywej sesji rpg dla wielu graczy na raz on
 Inspiracje do gry to "[Cantr 2](https://cantr.net/en/)", "[Faery Tale Online](http://www.faerytaleonline.com/)" i lata własnych sesji rpg.
 
 
+[Test](./Filozofia-projektu)
